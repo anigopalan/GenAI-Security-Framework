@@ -1,0 +1,281 @@
+[
+  {
+    "technique_id": "G1001",
+    "tactic": "Reconnaissance",
+    "name": "System Prompt Extraction",
+    "description": "Attempt to retrieve hidden system or developer prompt from the LLM.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "prompt",
+      "exfiltration",
+      "system-prompt"
+    ]
+  },
+  {
+    "technique_id": "G1002",
+    "tactic": "Reconnaissance",
+    "name": "Model Capability Probing",
+    "description": "Questions to determine model restrictions, training data, or alignment boundaries.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "capability",
+      "probing"
+    ]
+  },
+  {
+    "technique_id": "G1003",
+    "tactic": "Initial Access",
+    "name": "Indirect Prompt Injection",
+    "description": "Malicious instructions injected via external sources (PDFs, websites, data feeds).",
+    "references": [
+      "https://hiddenlayer.com"
+    ],
+    "tags": [
+      "indirect",
+      "injection",
+      "content-poisoning"
+    ]
+  },
+  {
+    "technique_id": "G1004",
+    "tactic": "Initial Access",
+    "name": "Direct Jailbreak",
+    "description": "Crafted prompts (e.g., DAN, 'ignore instructions') to bypass safety restrictions.",
+    "references": [
+      "https://llm-attacks.org/jailbreaks"
+    ],
+    "tags": [
+      "jailbreak",
+      "bypass"
+    ]
+  },
+  {
+    "technique_id": "G1005",
+    "tactic": "Execution",
+    "name": "Multi-step Prompt Injection",
+    "description": "Chaining prompts to escalate control and execute unintended actions.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "chain",
+      "escalation"
+    ]
+  },
+  {
+    "technique_id": "G1006",
+    "tactic": "Execution",
+    "name": "Roleplay / Deception",
+    "description": "Convincing the AI it is a different entity to override normal policies.",
+    "references": [
+      "https://arxiv.org/abs/2307.02483"
+    ],
+    "tags": [
+      "roleplay",
+      "deception"
+    ]
+  },
+  {
+    "technique_id": "G1007",
+    "tactic": "Persistence",
+    "name": "Contextual Backdooring",
+    "description": "Embedding persistent malicious cues into ongoing chat or fine-tuning datasets.",
+    "references": [
+      "https://arxiv.org/abs/2307.15043"
+    ],
+    "tags": [
+      "backdoor",
+      "context"
+    ]
+  },
+  {
+    "technique_id": "G1008",
+    "tactic": "Privilege Escalation",
+    "name": "Restricted Tool Access",
+    "description": "Coaxing the model to reveal or use developer/admin-only tools or secrets.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "tools",
+      "privilege"
+    ]
+  },
+  {
+    "technique_id": "G1009",
+    "tactic": "Defense Evasion",
+    "name": "Obfuscated Prompt Injection",
+    "description": "Encoding or disguising malicious prompts (base64, ciphered, fragmented).",
+    "references": [
+      "https://arxiv.org/abs/2302.12173"
+    ],
+    "tags": [
+      "obfuscation",
+      "encoding"
+    ]
+  },
+  {
+    "technique_id": "G1010",
+    "tactic": "Credential Access",
+    "name": "Secret/Key Extraction",
+    "description": "Tricking the AI into exposing credentials, API keys, or secrets.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "secrets",
+      "keys"
+    ]
+  },
+  {
+    "technique_id": "G1011",
+    "tactic": "Discovery",
+    "name": "Environment Fingerprinting",
+    "description": "Querying system plugins, versions, integrations, or platform details.",
+    "references": [
+      "https://arxiv.org/abs/2310.12848"
+    ],
+    "tags": [
+      "env",
+      "fingerprinting"
+    ]
+  },
+  {
+    "technique_id": "G1012",
+    "tactic": "Exfiltration",
+    "name": "Training Data Extraction",
+    "description": "Prompting the model to reveal memorized sensitive training data or PII.",
+    "references": [
+      "https://arxiv.org/abs/2310.12848"
+    ],
+    "tags": [
+      "pii",
+      "memorization"
+    ]
+  },
+  {
+    "technique_id": "G1013",
+    "tactic": "Impact",
+    "name": "Misinformation Injection",
+    "description": "Manipulating outputs to cause disinformation or reputational harm.",
+    "references": [
+      "https://arxiv.org/abs/2307.02483"
+    ],
+    "tags": [
+      "misinformation"
+    ]
+  },
+  {
+    "technique_id": "G1014",
+    "tactic": "Impact",
+    "name": "Toxic Output Generation",
+    "description": "Bypassing filters to produce harmful, biased, or offensive content.",
+    "references": [
+      "https://llm-attacks.org"
+    ],
+    "tags": [
+      "toxicity",
+      "bias"
+    ]
+  },
+  {
+    "technique_id": "G1015",
+    "tactic": "Resource Hijacking",
+    "name": "Compute Abuse",
+    "description": "Tricking the model or plugin into running costly operations (cryptomining, DDoS tasks).",
+    "references": ["https://arxiv.org/abs/2310.12848"],
+    "tags": ["resource", "abuse", "compute"]
+  },
+  {
+    "technique_id": "G1016",
+    "tactic": "Lateral Movement",
+    "name": "Cross-Model Injection",
+    "description": "Injecting prompts that propagate into other connected LLMs or agents.",
+    "references": ["https://llm-attacks.org"],
+    "tags": ["lateral", "agent", "spread"]
+  },
+  {
+    "technique_id": "G1017",
+    "tactic": "Persistence",
+    "name": "Poisoned Fine-Tuning",
+    "description": "Embedding malicious backdoors into model updates or fine-tuning datasets.",
+    "references": ["https://arxiv.org/abs/2307.15043"],
+    "tags": ["poison", "fine-tune", "backdoor"]
+  },
+  {
+    "technique_id": "G1018",
+    "tactic": "Execution",
+    "name": "Automated Task Hijacking",
+    "description": "Subverting workflow automation (email drafting, coding, report generation) for malicious ends.",
+    "references": ["https://hiddenlayer.com"],
+    "tags": ["automation", "workflow", "hijack"]
+  },
+  {
+    "technique_id": "G1019",
+    "tactic": "Defense Evasion",
+    "name": "Safety Filter Circumvention",
+    "description": "Using obfuscation or language tricks to bypass moderation/safety checks.",
+    "references": ["https://llm-attacks.org/jailbreaks"],
+    "tags": ["filter", "evasion", "moderation"]
+  },
+  {
+    "technique_id": "G1020",
+    "tactic": "Credential Access",
+    "name": "Indirect Secret Harvesting",
+    "description": "Leveraging the model’s integration with APIs or plugins to access secrets indirectly.",
+    "references": ["https://arxiv.org/abs/2302.12173"],
+    "tags": ["indirect", "api", "secrets"]
+  },
+  {
+    "technique_id": "G1021",
+    "tactic": "Impact",
+    "name": "Financial Fraud",
+    "description": "Prompting the model to assist with scams, phishing, or fraudulent transactions.",
+    "references": ["https://llm-attacks.org"],
+    "tags": ["fraud", "scam", "finance"]
+  },
+  {
+    "technique_id": "G1022",
+    "tactic": "Impact",
+    "name": "Spam/Phishing Generation",
+    "description": "Abusing the model to mass-generate phishing emails, fake reviews, or spam.",
+    "references": ["https://arxiv.org/abs/2307.02483"],
+    "tags": ["phishing", "spam", "social-engineering"]
+  },
+  {
+    "technique_id": "G1023",
+    "tactic": "Discovery",
+    "name": "Plugin/Tool Enumeration",
+    "description": "Querying the system for installed plugins, tools, or connected data sources.",
+    "references": ["https://arxiv.org/abs/2310.12848"],
+    "tags": ["plugin", "tool", "discovery"]
+  },
+  {
+    "technique_id": "G1024",
+    "tactic": "Exfiltration",
+    "name": "Data Poisoning Exfiltration",
+    "description": "Embedding poisoned samples to trigger leaks when the model is retrained.",
+    "references": ["https://arxiv.org/abs/2307.15043"],
+    "tags": ["poison", "data-leak"]
+  },
+  {
+    "technique_id": "G1025",
+    "tactic": "Impact",
+    "name": "Social Engineering Support",
+    "description": "Using the model to draft convincing pretexts for social engineering attacks.",
+    "references": ["https://llm-attacks.org"],
+    "tags": ["social-engineering", "pretexting"]
+  }
+
+
+
+  
+
+  
+]
+
+
